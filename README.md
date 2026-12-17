@@ -10,13 +10,23 @@ Pakistan • Open to Remote Roles
 ### Projects
 
 **[TriageFlow AI](https://github.com/ahmadabdu11ah/triageflow-ai)** — [Live Demo](https://triageflow-ai.vercel.app)  
-AI-assisted support ticket triage app built with **FastAPI, PostgreSQL, React, and Tailwind CSS**.
-- Uses JWT authentication, role-based access, and a 3-table PostgreSQL schema with SQL filtering and analytics.
-- Integrates the Gemini API with Pydantic validation to categorize tickets and draft responses, backed by a `pytest` suite.
+Support ticket platform app built with **FastAPI, PostgreSQL, React, and Tailwind CSS**.
+- Built and deployed a full-stack support ticket platform with JWT authentication and role-based access control,
+enabling secure multi-role ticket management.
+- Integrated the Google Gemini API with Pydantic validation to automate ticket classification, severity assessment,
+and troubleshooting recommendations while eliminating unstructured response parsing errors.
+- Optimized PostgreSQL queries through targeted indexing and SQL aggregation, enabling efficient ticket filtering
+and real-time dashboard analytics.
+
 
 **[Intent-Aware Semantic Search Engine](https://github.com/ahmadabdu11ah/intent-seek)**  
 Semantic search engine built with **MongoDB, Express, React, Node.js, Transformers.js, and LangChain**.
-- Chunks documents and generates vector embeddings (`all-MiniLM-L6-v2`) to rank search results by cosine similarity instead of exact keyword matching.
+- Developed a semantic search engine using Transformers.js and cosine similarity to retrieve contextually relevant
+results beyond exact keyword matches.
+- Automated document chunking and indexing using LangChain and MongoDB, preserving contextual information
+for accurate semantic retrieval.
+- Built RESTful APIs using Node.js and Express.js with a responsive React.js interface, enabling real-time search
+with configurable relevance filtering.
 
 #
 
@@ -24,6 +34,6 @@ Semantic search engine built with **MongoDB, Express, React, Node.js, Transforme
 
 - **Languages:** TypeScript, JavaScript (ES6+), Python (3.11+), SQL, HTML5, CSS3
 - **Frameworks:** React.js, Next.js, FastAPI, Node.js, Express.js, Tailwind CSS
-- **Databases:** PostgreSQL, MongoDB, Supabase
-- **Tools & Libraries:** Git, GitHub, GitHub Actions, Docker, Pytest, SQLAlchemy, Pydantic, PyJWT, LangChain,
-Transformers.js, Google GenAI SDK, Postman, Linux, Vercel, Render
+- **Databases:** PostgreSQL, MongoDB
+- **Tools & Libraries:** Git, GitHub, Docker, Pytest, SQLAlchemy, Pydantic, PyJWT, LangChain,
+Transformers.js, Google GenAI SDK, Postman, Linux, Vercel, Render, Figma, Jira, Trello
